@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maziar J. Hamad</title>
+<meta name="description" content="Maziar J. Hamad, PhD — sports scientist, researcher and lecturer in football and Olympic sport. Publications, teaching, congresses, products and sports science consulting.">
+<link rel="artifact-thumbnail" href="thumb.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Maziar J. Hamad, PhD — Sports Scientist">
+<meta property="og:description" content="Maziar J. Hamad, PhD — sports scientist, researcher and lecturer in football and Olympic sport. Publications, teaching, congresses, products and sports science consulting.">
+<meta property="og:image" content="thumb.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="photo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, but professional: a personal academic site that reads like a well-made testing report
+   IDEA the athlete testing report: a force trace, key figures, clean result tables
+   PICTURE a large adductor squeeze force–time trace, pre vs post match (the core of the PhD)
+   COLOUR warm sand leads as the ground, navy as the accent (type, buttons, consulting band, footer), soft peach for the post-match line and awards
+   TYPE Archivo 800 display + Source Sans 3 text
+   LAYOUT hero: name and intro across the top, figures right, trace full width beneath; phone: stacked */
+:root{color-scheme:light;
+--bg:#f7f1e7;
+--ink:#0b1d4d;
+--muted:#5b5a6e;
+--line:#e2d5bf;
+--soft:#efe3d0;
+--sand:#efe3d0;
+--card:#fffcf6;
+--peach:#f2a98a;
+--navy:#0b1d4d;
+--royal:#1f3a93;
+--royal-ink:#8fb0ff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--royal)}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,44px);font-weight:800}
+h3{font-size:20px;font-weight:700;line-height:1.25}
+p{margin:0 0 12px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.alt{background:var(--soft)}
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:var(--sand);color:var(--navy);border-bottom:2px solid var(--navy)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.mark{font:800 18px Archivo,sans-serif;color:var(--navy);text-decoration:none;white-space:nowrap}
+.lang{display:flex;flex:none;border:2px solid var(--navy);border-radius:999px;overflow:hidden}
+.lang button{font:700 14px "Source Sans 3",sans-serif;color:var(--navy);background:transparent;border:0;min-height:36px;min-width:44px;padding:0 10px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--navy);color:#fff}
+.lang button:focus-visible{outline:3px solid var(--peach);outline-offset:-3px}
+.profiles{display:flex;flex-wrap:wrap;gap:6px 18px;margin:18px 0 0;font-weight:600;font-size:16px}
+.profiles a{color:var(--navy);text-decoration:none;border-bottom:2px solid #cdbb9c;padding:4px 0}
+.profiles a:hover,.profiles a:focus-visible{border-color:var(--navy);outline:none}
+.awards{margin:14px 0 0;font-size:15px;color:#33395a;max-width:62ch}
+.awards b{display:inline-block;background:var(--navy);color:#fff;font-size:13px;padding:1px 9px;border-radius:999px;margin-right:8px;vertical-align:1px}
+.fig-n a{color:inherit;text-decoration:none}
+.fig-n a:hover span,.fig-n a:focus-visible span{text-decoration:underline}
+.mailrow{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.copy{font:700 14px "Source Sans 3",sans-serif;color:var(--navy);background:var(--sand);border:0;border-radius:999px;min-height:36px;padding:0 14px;cursor:pointer}
+.copy:focus-visible{outline:3px solid var(--peach);outline-offset:2px}
+.plinks a{white-space:nowrap}
+.links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1 1 0;justify-content:flex-end}
+@media(max-width:1100px){.links{flex-basis:100%;justify-content:flex-start;order:3}.lang{margin-left:auto}}
+.links a{flex:none;color:var(--navy);text-decoration:none;font-size:15px;font-weight:600;padding:10px 10px;border-radius:6px}
+.links a:hover,.links a:focus-visible{background:var(--navy);color:#fff;outline:none}
+/* hero */
+.hero{background:var(--sand);color:var(--navy);padding-bottom:0}
+.top{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-areas:"photo text" "figs figs";column-gap:clamp(28px,4vw,56px);row-gap:clamp(28px,4vw,44px);align-items:center}
+.txt{grid-area:text}
+.figs{grid-area:figs}
+.photo{grid-area:photo;width:clamp(150px,20vw,250px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:5px solid var(--card);box-shadow:0 0 0 5px var(--navy);display:block;justify-self:start}
+.hero h1{font-size:clamp(42px,6.4vw,76px);font-weight:800}
+.role{font:600 clamp(18px,2vw,22px)/1.35 Archivo,sans-serif;color:var(--royal);margin:14px 0 16px}
+.intro{color:#33395a;max-width:62ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:8px;font-weight:700;text-decoration:none;border:2px solid var(--navy)}
+.btn.solid{background:var(--navy);border-color:var(--navy);color:#fff}
+.btn.ghost{color:var(--navy);border-color:var(--navy)}
+.btn:hover,.btn:focus-visible{outline:3px solid var(--peach);outline-offset:2px}
+.fig-n b{color:var(--navy)}
+.figs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border-top:1px solid #cdbb9c;border-bottom:1px solid #cdbb9c}
+.fig-n{padding:16px 16px 14px;border-left:1px solid #cdbb9c}
+.fig-n:first-child{border-left:0;padding-left:0}
+
+
+
+.fig-n b{display:block;font:800 clamp(34px,4vw,48px)/1 Archivo,sans-serif}
+.fig-n span{color:var(--muted);font-size:15px}
+.trace{position:relative;height:clamp(240px,28vw,320px)}
+.trace.tall{height:clamp(380px,40vw,460px)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,40px)}
+@media(max-width:600px){.pair{grid-template-columns:minmax(0,1fr)}.pair .trace.tall{height:320px}}
+.figbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:clamp(28px,4vw,48px);margin-bottom:14px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tabs button,.arrows button{font:700 15px "Source Sans 3",sans-serif;color:var(--navy);background:transparent;border:2px solid var(--navy);border-radius:999px;min-height:44px;padding:0 16px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--navy);color:#fff}
+.arrows{display:flex;gap:6px}
+.arrows button{width:44px;padding:0;font-size:18px}
+.tabs button:focus-visible,.arrows button:focus-visible{outline:3px solid var(--peach);outline-offset:2px}
+.slides{touch-action:pan-y}
+.slides::-webkit-scrollbar{display:none}
+
+.slide{margin:0;display:none}.slide.on{display:block}
+.cap b{color:var(--navy)}
+.trace svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.trace svg text{font:600 14px "Source Sans 3",sans-serif}
+.cap{font-size:14px;color:var(--muted);padding:10px 0 18px}
+/* sections */
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.head p{color:var(--muted);margin:0;max-width:60ch}
+.two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,4vw,64px)}
+.lede{font-size:19px}
+.facts{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.facts li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.facts .k{color:var(--muted);font-weight:600}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.tl .yr{font:700 16px Archivo,sans-serif;color:var(--royal);white-space:nowrap}
+.tl .sub{color:var(--muted);font-size:15px}
+/* publications */
+.pubs{list-style:none;margin:0;padding:0;counter-reset:p}
+.pub{display:grid;grid-template-columns:4.5em minmax(0,1fr) auto;gap:18px;align-items:start;padding:18px 0;border-bottom:1px solid var(--line)}
+.pub .yr{font:800 22px Archivo,sans-serif;color:var(--royal)}
+.pub .t{font-weight:700;font-size:18px;line-height:1.35}
+.pub .a{color:var(--muted);font-size:15px;margin-top:4px}
+.pub .j{font-style:italic;font-size:15px}
+.pub .rel{font-size:15px;margin-top:6px}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--royal) 14%,transparent);color:var(--royal);margin-left:6px;white-space:nowrap;vertical-align:2px}
+.tag.award{background:color-mix(in srgb,var(--peach) 35%,transparent);color:#8a3417}
+.open{white-space:nowrap;font-weight:700;text-decoration:none;padding:10px 0}
+.open:hover{text-decoration:underline}
+/* tables */
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th{text-align:left;font-size:14px;color:var(--muted);font-weight:700;padding:10px 12px 10px 0;border-bottom:2px solid var(--ink)}
+td{padding:12px 12px 12px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td.nw{white-space:nowrap}
+.note{color:var(--muted);font-size:15px;margin-top:16px}
+/* chips */
+.orgs{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:0;border-top:1px solid var(--line)}
+.org{padding:18px 18px 18px 0;border-bottom:1px solid var(--line)}
+.org b{display:block;font:700 18px Archivo,sans-serif}
+.org span{color:var(--muted);font-size:15px}
+/* services */
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(12.5em,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+.card h3{margin-bottom:8px}
+.card p{color:var(--muted);margin:0;font-size:16px}
+.consult{background:var(--navy);color:#fff}
+.consult h2{color:#fff}
+.consult .head p{color:#d9cdb8}
+.consult .card h3{color:var(--navy)}
+.consult .card{background:var(--bg);color:var(--navy);border:0}
+.consult .card p{color:var(--muted)}
+.consult .btn.solid{background:var(--sand);border-color:var(--sand);color:var(--navy)}
+.prod{display:grid;grid-template-columns:repeat(auto-fit,minmax(18em,1fr));gap:16px}
+.prod .card{display:flex;flex-direction:column;gap:16px;padding:0;overflow:hidden}
+.prod .shot{display:block;position:relative;background:#e7e7e7;aspect-ratio:16/10;border-bottom:1px solid var(--line)}
+.prod .shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
+.prod .body{padding:0 22px 22px}
+.btn.solid.buy{background:var(--navy);color:#fff;border-color:var(--navy);min-height:44px;font-size:16px}
+.icon{width:72px;height:72px;border-radius:14px;background:var(--navy);box-shadow:inset 0 -6px 0 var(--sand);display:grid;place-items:center}
+/* footer */
+footer{background:var(--navy);color:#d6def5}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:start}
+footer h2{color:#fff}
+footer a{color:#fff}
+.contact{list-style:none;margin:0;padding:0}
+.contact li{padding:10px 0;border-bottom:1px solid #2a428a}
+footer h2{border-bottom:3px solid var(--sand);display:inline-block;padding-bottom:8px}
+.contact .k{display:block;font-size:14px;color:#9fb0dc}
+.small{font-size:14px;color:#9fb0dc;margin-top:28px}
+@media(max-width:900px){.two,footer .wrap{grid-template-columns:minmax(0,1fr)}.photo{width:clamp(120px,22vw,180px)}.fig-n{padding:14px 10px 12px}.fig-n:first-child{padding-left:0}.fig-n span{font-size:14px;line-height:1.35;display:block}}
+@media(max-width:600px){.top{grid-template-columns:minmax(0,1fr);grid-template-areas:"photo" "text" "figs"}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.fig-n{border-left:0;padding-left:0;border-top:1px solid #cdbb9c}.fig-n:nth-child(-n+2){border-top:0}.fig-n:nth-child(even){border-left:1px solid #cdbb9c;padding-left:16px}.fig-n:last-child:nth-child(odd){grid-column:1/-1}}
+@media(max-width:600px){
+ .pub{grid-template-columns:minmax(0,1fr)}
+ .pub .yr{font-size:18px}
+ .tl li,.facts li{grid-template-columns:minmax(0,1fr);gap:2px}
+ table{font-size:15px}
+ .stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}
+ .stack td{display:block;border:0;padding:2px 0}
+ .stack td::before{content:attr(data-l);display:block;font-size:13px;color:var(--muted);font-weight:700}
+ .prod .card{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+
+<nav aria-label="Sections">
+ <div class="wrap">
+  <a class="mark" href="#top">Maziar J. Hamad</a>
+  <div class="lang" role="group" aria-label="Language / Idioma"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="es" aria-pressed="false">ES</button></div>
+  <div class="links">
+   <a href="#about" data-es="Sobre mí">About</a><a href="#publications" data-es="Publicaciones">Publications</a><a href="#congresses" data-es="Congresos">Congresses</a><a href="#teaching" data-es="Docencia">Teaching</a><a href="#collaborations" data-es="Colaboraciones">Collaborations</a><a href="#education" data-es="Formación">Education</a><a href="#consulting" data-es="Consultoría">Consulting</a><a href="#products" data-es="Productos">Products</a><a href="#contact" data-es="Contacto">Contact</a>
+  </div>
+ </div>
+</nav>
+
+<header class="band hero" id="top">
+ <div class="wrap">
+  <div class="top">
+   <img class="photo" src="photo.png" alt="Portrait of Maziar J. Hamad" width="230" height="230">
+   <div class="txt">
+    <h1>Maziar J. Hamad</h1>
+    <p class="role" data-es="PhD, Científico del Deporte">PhD, Sports Scientist</p>
+    <p class="intro" data-es="Trabajo en fútbol profesional y deporte olímpico, ayudando a los equipos a convertir los datos de evaluación y monitorización de la carga en decisiones sobre el entrenamiento, la fatiga y la vuelta a la competición. Mi investigación estudia cómo las demandas del entrenamiento y la competición afectan a la fuerza de los aductores de cadera en futbolistas.">I work across professional football and Olympic sport, helping teams turn testing and load-monitoring data into decisions about training, fatigue and return to play. My research looks at how training and match demands affect hip adductor strength in football players.</p>
+    <div class="cta">
+     <a class="btn solid" href="#consulting" data-es="Trabaja conmigo">Work with me</a>
+     <a class="btn ghost" href="#publications" data-es="Lee mi investigación">Read my research</a>
+    </div>
+    <p class="profiles"><a href="https://scholar.google.com/citations?user=EvbtS9kAAAAJ&amp;hl=en">Google Scholar ↗</a><a href="https://www.researchgate.net/profile/Maziar-J-Hamad">ResearchGate ↗</a><a href="https://www.linkedin.com/in/maziar-hamad/">LinkedIn ↗</a><a href="https://orcid.org/0000-0002-2898-3577">ORCID ↗</a></p>
+    <p class="awards" data-es="&lt;b&gt;Premios&lt;/b&gt; Doctorado &lt;i&gt;cum laude&lt;/i&gt; (2026) · Mejor Comunicación Oral, Health &amp;amp; Performance Congress del SL Benfica (2026)"><b>Awards</b> PhD <i>cum laude</i> (2026) · Best Oral Communication, SL Benfica Health &amp; Performance Congress (2026)</p>
+   </div>
+   <div class="figs" id="figs"></div>
+  </div>
+  <div class="figbar">
+   <div class="tabs" role="tablist" aria-label="Research figures" id="tabs">
+    <button role="tab" id="tab0" aria-selected="true" data-i="0" data-es="Test de aductores">Squeeze test</button>
+    <button role="tab" id="tab1" aria-selected="false" data-i="1" data-es="Partido vs entrenamiento">Match vs training</button>
+    <button role="tab" id="tab2" aria-selected="false" data-i="2" data-es="Carga vs fuerza">Load vs strength</button>
+   </div>
+  </div>
+  <div class="slides" id="slides">
+   <figure class="slide">
+    <div class="trace" role="img" aria-label="Illustration of an adductor squeeze force trace, with post-match force lower than pre-match"><svg id="traceSvg"></svg></div>
+    <figcaption class="cap" data-es="Ilustración: un test de squeeze de aductores antes y después de un partido, la medida central de mi tesis doctoral.">Illustration: an adductor squeeze test before and after a match, the measurement at the centre of my PhD.</figcaption>
+   </figure>
+   <figure class="slide">
+    <div class="trace tall" role="img" aria-label="Acute change in adductor squeeze strength: median about minus 17 percent after matches and about plus 1 percent after training"><svg id="rainSvg"></svg></div>
+    <figcaption class="cap" data-es="&lt;b&gt;Los partidos redujeron de forma significativa la fuerza aguda, mientras que el efecto del entrenamiento fue mínimo.&lt;/b&gt; Cambio agudo en la fuerza de squeeze de aductores desde antes hasta justo después de cada sesión; cada punto es una sesión de un jugador. Datos de mi tesis doctoral."><b>Matches significantly reduced acute strength, while training effects were minimal.</b> Acute change in adductor squeeze strength from before to straight after each session, one dot per player-session. Data from my PhD.</figcaption>
+   </figure>
+   <figure class="slide">
+    <div class="pair">
+     <div class="trace tall" role="img" aria-label="Total distance in training against change in squeeze strength: more distance, larger strength loss, R squared 0.61"><svg id="regA"></svg></div>
+     <div class="trace tall" role="img" aria-label="High-intensity speed changes in training against change in squeeze strength: more speed changes, larger strength loss, R squared 0.38"><svg id="regB"></svg></div>
+    </div>
+    <figcaption class="cap" data-es="&lt;b&gt;Cuanto más corren y cambian de velocidad los jugadores en el entrenamiento, más fuerza de aductores pierden.&lt;/b&gt; El eje vertical muestra el cambio en la fuerza de squeeze desde antes hasta después del entrenamiento. Cada color es un jugador (12 jugadores); las líneas finas muestran la tendencia de cada jugador y la línea azul marino gruesa, la tendencia del grupo con su banda de confianza. Datos de mi tesis doctoral."><b>The more players run and change speed in training, the more hip adductor strength they lose.</b> The y-axis is the change in squeeze strength from before to after training. Each colour is one player (12 players); thin lines show each player's trend, the thick navy line the group trend and shaded confidence band. Data from my PhD.</figcaption>
+   </figure>
+  </div>
+ </div>
+</header>
+
+<section class="band" id="about">
+ <div class="wrap two">
+  <div>
+   <h2 data-es="Sobre mí">About me</h2>
+   <p class="lede" style="margin-top:20px" data-es="Soy un científico del deporte y preparador físico canadiense afincado en Murcia, España. He trabajado con organizaciones de fútbol profesional y deporte olímpico, y soy investigador y profesor en la Universidad Católica de Murcia (UCAM).">I'm a Canadian sports scientist and performance coach based in Murcia, Spain. I've worked with professional football and Olympic sport organizations, and I'm a researcher and lecturer at the Catholic University of Murcia (UCAM).</p>
+   <p data-es="Mi tesis doctoral estudió la carga externa de los entrenamientos y partidos de fútbol, medida con sensores inerciales, y su relación con los cambios agudos en la fuerza de squeeze de los aductores de cadera. Durante el doctorado también realicé una estancia de tres meses en el Sports Orthopaedic Research Center – Copenhagen (Dinamarca), donde trabajé en partes de este proyecto.">My PhD looked at the external load of football training and matches, measured with inertial sensors, and how it relates to acute changes in hip adductor squeeze strength. During my doctoral studies I also spent three months at the Sports Orthopaedic Research Center – Copenhagen, Denmark working on parts of this project.</p>
+   <p data-es="Fuera de la universidad, ofrezco consultoría en ciencias del deporte y tutorización académica, y desarrollo herramientas prácticas que ayudan a los entrenadores a planificar el entrenamiento y monitorizar a sus deportistas.">Outside the university, I offer sports science consulting and academic tutoring, and I build practical tools that help coaches plan training and monitor athletes.</p>
+   <ul class="facts" style="margin-top:24px">
+    <li data-es="&lt;span class=&quot;k&quot;&gt;Residencia&lt;/span&gt;&lt;span&gt;Murcia, España&lt;/span&gt;"><span class="k">Based in</span><span>Murcia, Spain</span></li>
+    <li data-es="&lt;span class=&quot;k&quot;&gt;Idiomas&lt;/span&gt;&lt;span&gt;Inglés (nativo) · Kurdo (fluido) · Español (C1)&lt;/span&gt;"><span class="k">Languages</span><span>English (native) · Kurdish (fluent) · Spanish (C1)</span></li>
+    <li data-es="&lt;span class=&quot;k&quot;&gt;Certificación&lt;/span&gt;&lt;span&gt;Certified Strength and Conditioning Coach, NSCA&lt;/span&gt;"><span class="k">Certified</span><span>Certified Strength and Conditioning Coach, NSCA</span></li>
+    <li data-es="&lt;span class=&quot;k&quot;&gt;Miembro&lt;/span&gt;&lt;span&gt;Sports Scientist Canada (Own the Podium)&lt;/span&gt;"><span class="k">Member</span><span>Sports Scientist Canada (Own the Podium)</span></li>
+   </ul>
+  </div>
+  <div>
+   <h3 style="margin-bottom:8px" data-es="Experiencia">Experience</h3>
+   <ul class="tl" id="exp"></ul>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="publications">
+ <div class="wrap">
+  <div class="head">
+   <h2 data-es="Publicaciones">Publications</h2>
+   <p data-es="Trabajos revisados por pares sobre la fuerza de los aductores de cadera, la carga de partido y entrenamiento, y el entrenamiento de sprint. Lista completa y actualizada en &lt;a href=&quot;https://scholar.google.com/citations?user=EvbtS9kAAAAJ&amp;amp;hl=en&quot;&gt;Google Scholar&lt;/a&gt; y &lt;a href=&quot;https://orcid.org/0000-0002-2898-3577&quot;&gt;ORCID&lt;/a&gt;.">Peer-reviewed work on hip adductor strength, match and training load, and sprint training. Full, up-to-date list on <a href="https://scholar.google.com/citations?user=EvbtS9kAAAAJ&amp;hl=en">Google Scholar</a> and <a href="https://orcid.org/0000-0002-2898-3577">ORCID</a>.</p>
+  </div>
+  <ol class="pubs" id="pubs"></ol>
+  <h3 style="margin-top:40px;margin-bottom:4px" data-es="Otras publicaciones">Other publications</h3>
+  <ol class="pubs" id="other"></ol>
+ </div>
+</section>
+
+<section class="band" id="congresses">
+ <div class="wrap">
+  <div class="head">
+   <h2 data-es="Congresos y ponencias invitadas">Congresses and invited talks</h2>
+   <p data-es="Comunicaciones orales, talleres y foros.">Oral presentations, workshops and forums.</p>
+  </div>
+  <ul class="tl" id="talks"></ul>
+ </div>
+</section>
+
+<section class="band alt" id="teaching">
+ <div class="wrap">
+  <div class="head">
+   <h2 data-es="Docencia">Teaching</h2>
+   <p data-es="Docencia de grado, máster y doctorado en la UCAM, en inglés y español.">Undergraduate, master's and doctoral teaching at UCAM, in English and Spanish.</p>
+  </div>
+  <div class="scroll">
+   <table class="stack">
+    <thead><tr><th data-es="Asignatura">Course</th><th data-es="Titulación">Programme</th><th data-es="Cursos">Years</th></tr></thead>
+    <tbody id="teach"></tbody>
+   </table>
+  </div>
+  <p class="note" data-es="Coordinador de las asignaturas “Program Design as related to Strength and Conditioning” y “Planificación y Diseño de Programas de Fuerza y Acondicionamiento Físico”. Tutor académico de estudiantes universitarios.">Module coordinator for “Program Design as related to Strength and Conditioning” and “Planificación y Diseño de Programas de Fuerza y Acondicionamiento Físico”. Academic tutor to university students.</p>
+ </div>
+</section>
+
+<section class="band" id="collaborations">
+ <div class="wrap">
+  <div class="head">
+   <h2 data-es="Colaboraciones">Collaborations</h2>
+   <p data-es="Clubes, organizaciones deportivas y centros de investigación con los que he trabajado.">Clubs, sport organizations and research centres I've worked with.</p>
+  </div>
+  <div class="orgs" id="orgs"></div>
+ </div>
+</section>
+
+<section class="band alt" id="education">
+ <div class="wrap two">
+  <div>
+   <h2 data-es="Formación">Education</h2>
+   <ul class="tl" id="edu" style="margin-top:20px"></ul>
+  </div>
+  <div>
+   <h3 style="margin-bottom:8px" data-es="Formación complementaria">Further training</h3>
+   <ul class="tl" id="courses"></ul>
+  </div>
+ </div>
+</section>
+
+<section class="band consult" id="consulting">
+ <div class="wrap">
+  <div class="head">
+   <h2 data-es="Consultoría en ciencias del deporte">Sports science consulting</h2>
+   <p data-es="Para clubes, selecciones nacionales, entrenadores y profesionales que buscan respuestas claras y basadas en la evidencia a partir de sus datos, y para estudiantes de máster y doctorado que necesitan apoyo en su investigación.">For clubs, national teams, coaches and practitioners who want clear, evidence-based answers from their data, and for master's and doctoral students who want support with their research.</p>
+  </div>
+  <div class="svc" id="svc"></div>
+  <div class="cta" data-es="Contacta conmigo"><a class="btn solid" href="#contact">Get in touch</a></div>
+ </div>
+</section>
+
+<section class="band" id="products">
+ <div class="wrap">
+  <div class="head">
+   <h2 data-es="Productos">Products</h2>
+   <p data-es="Herramientas de software personalizadas que he desarrollado y que usan cientos de entrenadores en todo el mundo.">Custom software tools I've built that are used by hundreds of coaches around the world.</p>
+  </div>
+  <div class="prod" id="prod"></div>
+ </div>
+</section>
+
+<footer class="band" id="contact">
+ <div class="wrap">
+  <div>
+   <h2 data-es="Contacto">Contact</h2>
+   <p style="margin-top:16px;max-width:52ch" data-es="Para consultoría, tutorización, colaboraciones de investigación o dudas sobre los productos, escríbeme por email y te responderé.">For consulting, tutoring, research collaboration or product questions, email me and I'll get back to you.</p>
+  </div>
+  <ul class="contact">
+   <li><span class="k">Email</span><span class="mailrow"><a href="mailto:mjhsportsscience@gmail.com" id="mail">mjhsportsscience@gmail.com</a><button type="button" class="copy" id="copyMail" data-es="Copiar email">Copy email</button></span></li>
+   <li><span class="k" data-es="Perfiles">Profiles</span><span class="plinks"><a href="https://scholar.google.com/citations?user=EvbtS9kAAAAJ&amp;hl=en">Google Scholar</a> · <a href="https://www.researchgate.net/profile/Maziar-J-Hamad">ResearchGate</a> · <a href="https://www.linkedin.com/in/maziar-hamad/">LinkedIn</a> · <a href="https://orcid.org/0000-0002-2898-3577">ORCID</a></span></li>
+   <li data-es="&lt;span class=&quot;k&quot;&gt;Afiliación&lt;/span&gt;UCAM Research Center for High Performance Sport, Universidad Católica de Murcia (UCAM), Murcia, España"><span class="k">Affiliation</span>UCAM Research Center for High Performance Sport, Catholic University of Murcia (UCAM), Murcia, Spain</li>
+  </ul>
+ </div>
+ <p class="small wrap">© 2026 Maziar J. Hamad</p>
+</footer>
+
+<script>
+{
+/* ===== EDIT YOUR CONTENT HERE ===== */
+const FIGS=[
+ {n:'6',l:'peer-reviewed articles'},
+ {n:'4',l:'as first author'},
+ {n:'6',l:'congress talks and workshops'},
+ {n:'3',l:'h-index',u:'https://scholar.google.com/citations?user=EvbtS9kAAAAJ&hl=en'},
+ {n:'14',l:'supervised bachelor & master\'s theses'}
+];
+const EXP=[
+ {y:'2023 – now',t:'Researcher & Lecturer',s:'UCAM Research Center for High Performance Sport, Catholic University of Murcia (UCAM) · research, teaching and coordination'},
+ {y:'2023 – now',t:'Sports scientist',s:'UCAM CF · professional football'},
+ {y:'2025',t:'Research stay',s:'Sports Orthopaedic Research Center – Copenhagen (SORC-C), Denmark · 3 months'},
+ {y:'2023',t:'Physical performance coach',s:'Canadian Sport Institute Pacific'},
+ {y:'2023',t:'Physical performance coach',s:'Luge Canada · Bobsleigh Canada Skeleton · Olympic sport'}
+];
+const PUBS=[
+ {y:2026,t:'Are Running, Speed Change and Kicking Metrics during Football Training Associated with Reductions in Hip Adductor Strength?',a:'J. Hamad M, Alcaraz PE, Barrett S, Thorborg K, Spyrou K',j:'International Journal of Sports Science & Coaching',u:'https://doi.org/10.1177/17479541261490037',first:true},
+ {y:2026,t:'Hip-Adductor Strength Declines Across a Futsal Tournament and Is Associated With Internal Load in Under-19 Female Players',a:'Spyrou K, Marcial Granea L, Alcaraz PE, J. Hamad M',j:'Women in Sport and Physical Activity Journal, 34(1)',u:'https://doi.org/10.1123/wspaj.2026-0036'},
+ {y:2026,t:'The Acute Effect of Training on Hip Adduction Strength Within a Football Microcycle',a:'J. Hamad M, Alcaraz PE, Thorborg K, Barrett S, Spyrou K',j:'Biology of Sport',u:'https://doi.org/10.5114/biolsport.2026.159562',first:true},
+ {y:2025,t:'Match-Related Acute and Residual Changes of Hip-Adduction Strength in Youth Soccer Players',a:'J. Hamad M, Alcaraz PE, Thorborg K, Martínez Serrano A, Spyrou K',j:'Journal of Human Kinetics',u:'https://jhk.termedia.pl/Match-Related-Acute-and-Residual-Changes-of-Hip-Adduction-Strength-in-Youth-Soccer,204377,0,2.html',first:true},
+ {y:2025,t:'The Time Course of Postmatch Physical Impairments in Professional Soccer: A Systematic Review',a:'Drayton A, J. Hamad M, Spyrou K',j:'Journal of Strength and Conditioning Research',u:'https://pubmed.ncbi.nlm.nih.gov/40845278/'},
+ {y:2023,t:'Effects of Combined Uphill–Downhill Sprinting Versus Resisted Sprinting Methods on Sprint Performance: A Systematic Review and Meta-analysis',a:'J. Hamad M, Alcaraz PE, Sáez de Villarreal E',j:'Sports Medicine',u:'https://doi.org/10.1007/s40279-023-01916-y',first:true,
+  rel:[{t:'Correction (2024)',u:'https://doi.org/10.1007/s40279-024-02001-8'},{t:'Response to comment (2024)',u:'https://doi.org/10.1007/s40279-024-02023-2'}]}
+];
+const OTHER=[
+ {y:2026,t:'Primary and Secondary Prevention Strategies for Adductor Related Groin Pain in Football',a:'DeLang MD, Ishøi L, J. Hamad M',j:'Aspetar Sports Medicine Journal, Vol. 15 (Targeted Topic: Decoding Groin Pain)',u:'https://journal.aspetar.com/en/journals/volume-15-targeted-topic-decoding-groin-pain/primary-and-secondary-prevention-strategies-for-adductor-related-groin-pain-in-football'}
+];
+const TALKS=[
+ {y:'Oct 2026',t:'The Relationship between External Load Metrics and Hip Adductor Fatigue during Training in Youth Football',s:'Health & Performance Congress, SL Benfica · Lisbon, Portugal',award:'Best Oral Communication'},
+ {y:'Oct 2026',t:'Football IMU-Derived External Load Metrics and their Association with Acute Hip Adductor Strength Changes',s:'Playermaker Research Forum · United Kingdom'},
+ {y:'Oct 2025',t:'Acute Training Changes to Hip-Adduction Strength',s:'Strength and Conditioning Society Annual Conference · Oslo, Norway'},
+ {y:'Oct 2024',t:'Changes in Hip Adductor Strength Following Matches in Youth Football Players',s:'Strength and Conditioning Society Annual Conference · Murcia, Spain'},
+ {y:'Oct 2024',t:'Workshop: Understanding the Kicking and Mechanical Outcomes of Team Sports: Implications for Performance and Return to Play',s:'Strength and Conditioning Society 7th Annual Conference · Murcia, Spain'},
+ {y:'Oct 2023',t:'Effects of Combined Uphill–Downhill Sprinting Versus Resisted Sprinting Methods on Sprint Performance',s:'Hellenic Society of Biochemistry and Physiology of Exercise & 6th SCS Conference · Athens, Greece'}
+];
+const TEACH=[
+ {c:'Assessment and Control of Physical and Sport Performance',p:'BSc Sport Sciences',y:'2026–27'},
+ {c:'Fundamental Principles of Athlete Testing & Monitoring',p:'UCAM Doctoral Research Seminars',y:'2026'},
+ {c:'Planning of Sport Training',p:'BSc Physical Activity and Sport Sciences',y:'2023–25'},
+ {c:'Research Methodology',p:'Master in High Performance Sport: Strength and Conditioning',y:'2024–25'},
+ {c:'Sport Recreation',p:'BSc Physical Activity and Sport Sciences',y:'2024–25'},
+ {c:'Neuromuscular Assessment in Football: Injuries and Return to Play',p:'Master in Fitness Training and Rehabilitation in Football',y:'2024'},
+ {c:'Learning, Development and Motor Control',p:'BSc Physical Activity and Sport Sciences',y:'2023–24'}
+];
+const ORGS=[
+ {t:'UCAM CF',s:'Professional football club · Sports scientist'},
+ {t:'Luge Canada',s:'Olympic sport · Physical performance coach'},
+ {t:'Bobsleigh Canada Skeleton',s:'Olympic sport · Physical performance coach'},
+ {t:'Canadian Sport Institute Pacific',s:'High-performance sport institute'},
+ {t:'SORC-C, Denmark',s:'Sports orthopaedic research centre'},
+ {t:'Playermaker',s:'Sports technology, research forum'}
+];
+const EDU=[
+ {y:'2026',t:'PhD, Sports Science (cum laude)',s:'UCAM · The Acute and Residual Neuromuscular Responses of the Hip Adductors to Match and Training Demands and their Association with External Load in Youth Football Players'},
+ {y:'2022',t:'Master in High Performance Sport: Strength and Conditioning',s:'UCAM'},
+ {y:'2011',t:'BSc, Biological Science',s:'University of Guelph, Canada'}
+];
+const COURSES=[
+ {y:'2023',t:'Data Scientist with R',s:'DataCamp · 30 hours'},
+ {y:'2021',t:'Advanced Biomechanics',s:'University of Waterloo · 60 hours'},
+ {y:'',t:'Certified Strength and Conditioning Coach',s:'National Strength and Conditioning Association (NSCA)'}
+];
+const SVC=[
+ {t:'Load monitoring',d:'Understanding the data from GPS/IMU player wearables to gain insight and make informed training and selection decisions.'},
+ {t:'Testing',d:'Guidance on strength, speed and neuromuscular testing with force plates, dynamometers and field tests.'},
+ {t:'Reporting and interpretation',d:'Generation of customized reports and in-house dashboards for your team to have a complete picture of your training and testing data.'},
+ {t:'Academic tutoring',d:'Support for master’s and doctoral students: study design, statistics, writing and publishing.'},
+ {t:'Guest lectures and talks',d:'Invited lectures for university sports science programmes, and keynote or invited talks at congresses on load monitoring, testing and hip adductor research.'}
+];
+const PROD=[
+ {t:'Pro Trainer Template',d:'A custom training program builder that helps coaches create their own training systems without paying monthly subscription fees.',icon:'grid',img:'prod-template.jpg',u:'https://payhip.com/b/a3ROZ'},
+ {t:'Pro Trainer Monitoring',d:'A custom monitoring tool to track the wellness of your athletes, all without paying monthly subscription fees.',icon:'line',img:'prod-monitoring.jpg',u:'https://payhip.com/b/Enle2'}
+];
+/* ===== END OF CONTENT ===== */
+
+/* ===== SPANISH VERSION (edit translations here; same order as the lists above) ===== */
+const ES={
+ FIGS:['artículos revisados por pares','como primer autor','ponencias y talleres en congresos','índice h','TFG y TFM dirigidos'],
+ EXP:[{y:'2023 – actualidad',t:'Investigador y profesor',s:'UCAM Research Center for High Performance Sport, Universidad Católica de Murcia (UCAM) · investigación, docencia y coordinación'},{y:'2023 – actualidad',t:'Científico del deporte',s:'UCAM CF · fútbol profesional'},{t:'Estancia de investigación',s:'Sports Orthopaedic Research Center – Copenhagen (SORC-C), Dinamarca · 3 meses'},{t:'Preparador físico',s:'Canadian Sport Institute Pacific'},{t:'Preparador físico',s:'Luge Canada · Bobsleigh Canada Skeleton · deporte olímpico'}],
+ PUBS:[{},{},{},{},{},{rel:[{t:'Corrección (2024)',u:'https://doi.org/10.1007/s40279-024-02001-8'},{t:'Respuesta a comentario (2024)',u:'https://doi.org/10.1007/s40279-024-02023-2'}]}],
+ TALKS:[{y:'Oct. 2026',s:'Health & Performance Congress, SL Benfica · Lisboa, Portugal',award:'Mejor Comunicación Oral'},{y:'Oct. 2026',s:'Playermaker Research Forum · Reino Unido'},{y:'Oct. 2025',s:'Strength and Conditioning Society Annual Conference · Oslo, Noruega'},{y:'Oct. 2024',s:'Strength and Conditioning Society Annual Conference · Murcia, España'},{y:'Oct. 2024',s:'Strength and Conditioning Society 7th Annual Conference · Murcia, España'},{y:'Oct. 2023',s:'Hellenic Society of Biochemistry and Physiology of Exercise & 6th SCS Conference · Atenas, Grecia'}],
+ TEACH:[{c:'Evaluación y Control del Rendimiento Físico y Deportivo',p:'Grado en Ciencias del Deporte'},{c:'Fundamentos de la Evaluación y Monitorización del Deportista',p:'Seminarios de Investigación Doctoral UCAM'},{c:'Planificación del Entrenamiento Deportivo',p:'Grado en Ciencias de la Actividad Física y del Deporte'},{c:'Metodología de la Investigación',p:'Máster en Alto Rendimiento Deportivo: Fuerza y Acondicionamiento Físico'},{c:'Recreación Deportiva',p:'Grado en Ciencias de la Actividad Física y del Deporte'},{c:'Evaluación Neuromuscular en Fútbol: Lesiones y Vuelta a la Competición',p:'Máster en Preparación Física y Readaptación en Fútbol'},{c:'Aprendizaje, Desarrollo y Control Motor',p:'Grado en Ciencias de la Actividad Física y del Deporte'}],
+ ORGS:[{s:'Club de fútbol profesional · Científico del deporte'},{s:'Deporte olímpico · Preparador físico'},{s:'Deporte olímpico · Preparador físico'},{s:'Instituto de deporte de alto rendimiento'},{t:'SORC-C, Dinamarca',s:'Centro de investigación en ortopedia deportiva'},{s:'Tecnología deportiva, foro de investigación'}],
+ EDU:[{t:'Doctorado en Ciencias del Deporte (cum laude)'},{t:'Máster en Alto Rendimiento Deportivo: Fuerza y Acondicionamiento Físico'},{t:'Grado en Ciencias Biológicas (BSc)',s:'University of Guelph, Canadá'}],
+ COURSES:[{s:'DataCamp · 30 horas'},{t:'Biomecánica Avanzada',s:'University of Waterloo · 60 horas'},{}],
+ SVC:[{t:'Monitorización de la carga',d:'Interpretación de los datos de los dispositivos GPS/IMU de los jugadores para obtener información útil y tomar decisiones informadas sobre el entrenamiento y la selección.'},{t:'Evaluación',d:'Asesoramiento en la evaluación de la fuerza, la velocidad y la función neuromuscular con plataformas de fuerza, dinamómetros y tests de campo.'},{t:'Informes e interpretación',d:'Elaboración de informes personalizados y dashboards propios para que tu equipo tenga una visión completa de sus datos de entrenamiento y evaluación.'},{t:'Tutorización académica',d:'Apoyo a estudiantes de máster y doctorado: diseño de estudios, estadística, redacción y publicación.'},{t:'Clases y ponencias invitadas',d:'Clases invitadas en programas universitarios de ciencias del deporte y ponencias invitadas en congresos sobre monitorización de la carga, evaluación e investigación en aductores de cadera.'}],
+ PROD:[{d:'Un generador de programas de entrenamiento personalizado que ayuda a los entrenadores a crear sus propios sistemas de entrenamiento sin pagar cuotas de suscripción mensuales.'},{d:'Una herramienta de monitorización personalizada para seguir el bienestar de tus deportistas, sin pagar cuotas de suscripción mensuales.'}]
+};
+/* ===== END OF SPANISH VERSION ===== */
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+let LANG='en';
+const tr=(en,sp)=>LANG==='es'?sp:en;
+const loc=(arr,key)=>arr.map((e,i)=>LANG==='es'&&ES[key]&&ES[key][i]?{...e,...ES[key][i]}:e);
+const tl=(arr)=>arr.map(e=>`<li><span class="yr">${esc(e.y)}</span><span><b>${esc(e.t)}</b>${e.award?`<span class="tag award">${esc(e.award)}</span>`:''}<br><span class="sub">${esc(e.s)}</span></span></li>`).join('');
+const ICONS={};
+const renderAll=()=>{
+ $('figs').innerHTML=FIGS.map((f,i)=>{const l=LANG==='es'?ES.FIGS[i]||f.l:f.l;const inner=`<b>${esc(f.n)}</b><span>${esc(l)}</span>`;return `<div class="fig-n">${f.u?`<a href="${esc(f.u)}">${inner}</a>`:inner}</div>`}).join('');
+ $('exp').innerHTML=tl(loc(EXP,'EXP'));
+ $('talks').innerHTML=tl(loc(TALKS,'TALKS'));
+ $('edu').innerHTML=tl(loc(EDU,'EDU'));
+ $('courses').innerHTML=tl(loc(COURSES,'COURSES'));
+ const pubRow=p=>`<li class="pub"><span class="yr">${p.y}</span><div><div class="t">${esc(p.t)}${p.first?`<span class="tag">${tr('First author','Primer autor')}</span>`:''}</div><div class="a">${esc(p.a)}</div><div class="j">${esc(p.j)}</div>${p.rel?`<div class="rel">${p.rel.map(r=>`<a href="${esc(r.u)}">${esc(r.t)}</a>`).join(' · ')}</div>`:''}</div><a class="open" href="${esc(p.u)}">${tr('Read paper ↗','Leer artículo ↗')}</a></li>`;
+ $('pubs').innerHTML=loc(PUBS,'PUBS').map(pubRow).join('');
+ $('other').innerHTML=OTHER.map(pubRow).join('');
+ $('teach').innerHTML=loc(TEACH,'TEACH').map(r=>`<tr><td data-l="${tr('Course','Asignatura')}"><b>${esc(r.c)}</b></td><td data-l="${tr('Programme','Titulación')}">${esc(r.p)}</td><td data-l="${tr('Years','Cursos')}" class="nw">${esc(r.y)}</td></tr>`).join('');
+ $('orgs').innerHTML=loc(ORGS,'ORGS').map(o=>`<div class="org"><b>${esc(o.t)}</b><span>${esc(o.s)}</span></div>`).join('');
+ $('svc').innerHTML=loc(SVC,'SVC').map(s=>`<div class="card"><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p></div>`).join('');
+ $('prod').innerHTML=loc(PROD,'PROD').map(p=>`<div class="card">${p.img?`<a class="shot" href="${esc(p.u)}" aria-label="${esc(p.t)}"><img src="${esc(p.img)}" alt="${tr('Screenshot of','Captura de')} ${esc(p.t)}" loading="lazy"></a>`:''}<div class="body"><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p>${p.u?`<p style="margin-top:14px"><a class="btn solid buy" href="${esc(p.u)}">${tr('View and buy ↗','Ver y comprar ↗')}</a></p>`:''}</div></div>`).join('');
+};
+renderAll();
+
+/* force-time squeeze trace */
+const s=$('traceSvg');
+const curve=(t,peak,rise,hold)=>{ // smooth rise, plateau with tremor, release
+ if(t<0.08)return 0;
+ const u=t-0.08;
+ let f;
+ if(u<rise)f=peak*(1-Math.cos(Math.PI*u/rise))/2;
+ else if(u<rise+hold)f=peak*(1-0.05*(u-rise)/hold)+peak*0.012*Math.sin(u*90);
+ else{const d=(u-rise-hold)/0.12;f=d<1?peak*0.95*(1+Math.cos(Math.PI*d))/2:0}
+ return Math.max(0,f);
+};
+const draw=()=>{
+ const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+ const L=8,R=W<520?8:150,T=W<520?40:28,B=30,pw=W-L-R,ph=H-T-B;
+ const N=220,pre=[],post=[];
+ for(let i=0;i<=N;i++){const t=i/N;pre.push([L+t*pw,T+ph-curve(t,1,0.22,0.42)*ph]);post.push([L+t*pw,T+ph-curve(t,0.82,0.24,0.40)*ph])}
+ const path=a=>a.map((p,i)=>(i?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1)).join('');
+ const area=path(pre)+`L${L+pw} ${T+ph}L${L} ${T+ph}Z`;
+ const pk=T+ph-ph*1, pp=T+ph-ph*0.82, xm=L+pw*0.52;
+ let g='';
+ for(let k=1;k<=4;k++){const y=T+ph-ph*k/4;g+=`<line x1="${L}" x2="${L+pw}" y1="${y}" y2="${y}" stroke="#d9c9ad" stroke-width="1"/>`}
+ s.innerHTML=`<defs><linearGradient id="gA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1d4d" stop-opacity=".55"/><stop offset="1" stop-color="#1f45c9" stop-opacity=".08"/></linearGradient></defs>
+ ${g}<line x1="${L}" x2="${L+pw}" y1="${T+ph}" y2="${T+ph}" stroke="#8d7f67" stroke-width="1.5"/>
+ <path d="${area}" fill="#e1cfb0"/>
+ <path d="${path(pre)}" fill="none" stroke="#0b1d4d" stroke-width="3"/>
+ <path d="${path(post)}" fill="none" stroke="#d0673f" stroke-width="3"/>
+ <line x1="${xm}" x2="${xm}" y1="${pk+4}" y2="${pp-4}" stroke="#0b1d4d" stroke-width="2"/>
+ <path d="M${xm-5} ${pp-10}L${xm} ${pp-3}L${xm+5} ${pp-10}" fill="none" stroke="#0b1d4d" stroke-width="2"/>
+ <text x="${W<520?xm-8:xm+10}" y="${(pk+pp)/2+5}" fill="#0b1d4d" text-anchor="${W<520?'end':'start'}">${tr('acute drop','caída aguda')}</text>
+ ${W<520?`<text x="${L}" y="${T-10}" fill="#0b1d4d">${tr('Pre-match','Prepartido')}</text><text x="${L+92}" y="${T-10}" fill="#b4532f">${tr('Post-match','Pospartido')}</text>`:
+ `<text x="${L+pw+14}" y="${pk+5}" fill="#0b1d4d">${tr('Pre-match','Prepartido')}</text><text x="${L+pw+14}" y="${pp+5}" fill="#b4532f">${tr('Post-match','Pospartido')}</text>`}
+ <text x="${L}" y="${H-8}" fill="#5b5a6e">${tr('Time →','Tiempo →')}</text>`;
+};
+const traceObs=new ResizeObserver(draw);traceObs.observe(s);
+
+/* raincloud: acute change (%) in squeeze strength, match vs training (values read from the analysis figure) */
+const RAIN=[
+ {k:'Match',c:'#d0673f',t:'#b4532f',v:[5,3.4,0.9,-1.4,-11.5,-12.8,-13.7,-15.7,-16.5,-17.4,-17.3,-19.2,-19.3,-22.3,-23.4,-23.8,-24,-30,-40.4]},
+ {k:'Training',c:'#1f3a93',t:'#0b1d4d',v:[14.2,14.1,11.1,11.2,10.8,8.3,6.3,5.5,4.8,4.6,3.6,3.4,3.2,2.4,1.7,1.4,0.9,0.3,-3.2,-3.4,-3.6,-3.5,-4.3,-4.9,-5.7,-6.2,-7.2,-9,-9.5,-12.4,-16.3,-16.6]}
+];
+const q=(a,p)=>{const b=[...a].sort((x,y)=>x-y),i=(b.length-1)*p,lo=Math.floor(i);return b[lo]+(b[Math.ceil(i)]-b[lo])*(i-lo)};
+const rs=$('rainSvg');
+const drawRain=()=>{
+ const W=rs.clientWidth,H=rs.clientHeight;if(!W||!H)return;
+ const nar=W<520,L=nar?46:62,R=12,T=12,B=50,pw=W-L-R,ph=H-T-B;
+ const lo=-50,hi=25,y=v=>T+(hi-v)/(hi-lo)*ph;
+ let o='';
+ for(let v=-50;v<=20;v+=10){o+=`<line x1="${L}" x2="${L+pw}" y1="${y(v)}" y2="${y(v)}" stroke="#d9c9ad"/><text x="${L-10}" y="${y(v)+5}" fill="#5b5a6e" text-anchor="end">${v>0?'+':v<0?'−':''}${Math.abs(v)}%</text>`}
+ o+=`<line x1="${L}" x2="${L+pw}" y1="${y(0)}" y2="${y(0)}" stroke="#0b1d4d" stroke-width="1.5" stroke-dasharray="4 4"/>`;
+ if(!nar)o+=`<text x="14" y="${T+ph/2}" fill="#5b5a6e" text-anchor="middle" transform="rotate(-90 14 ${T+ph/2})">${tr('Acute change','Cambio agudo')}</text>`;
+ const cw=Math.min(pw/RAIN.length,330),x0=L+(pw-cw*RAIN.length)/2,r=nar?3.5:4.5;
+ RAIN.forEach((g,gi)=>{
+  const cx=x0+cw*(gi+0.5),v=g.v;
+  const mean=v.reduce((m,n)=>m+n,0)/v.length,sd=Math.sqrt(v.reduce((a,b)=>a+(b-mean)**2,0)/v.length),bw=1.06*sd*v.length**-0.2;
+  // rain: jittered points with simple overlap avoidance
+  const rx0=cx-cw*0.36,rx1=cx-cw*0.10;let seed=gi*977+13;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+  const placed=[];
+  [...v].sort((a,b)=>a-b).forEach(u=>{const py=y(u);let best=null,bd=-1;
+   for(let k=0;k<40;k++){const px=rx0+rnd()*(rx1-rx0);let d=1e9;for(const q2 of placed)d=Math.min(d,Math.hypot(q2[0]-px,q2[1]-py));if(d>bd){bd=d;best=px}if(d>2*r+2)break}
+   placed.push([best,py])});
+  placed.forEach(p=>{o+=`<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="${r}" fill="${g.c}" fill-opacity=".8" stroke="#efe3d0" stroke-width="1"/>`});
+  // box
+  const q1=q(v,.25),md=q(v,.5),q3=q(v,.75),iq=q3-q1,wl=Math.min(...v.filter(u=>u>=q1-1.5*iq)),wh=Math.max(...v.filter(u=>u<=q3+1.5*iq));
+  const bx=cx-cw*0.01,bwid=Math.max(12,Math.min(24,cw*0.08));
+  o+=`<line x1="${bx}" x2="${bx}" y1="${y(wh)}" y2="${y(wl)}" stroke="${g.c}" stroke-width="2"/>`;
+  o+=`<rect x="${bx-bwid/2}" y="${y(q3)}" width="${bwid}" height="${y(q1)-y(q3)}" rx="3" fill="#fffcf6" stroke="${g.c}" stroke-width="2"/>`;
+  o+=`<line x1="${bx-bwid/2-2}" x2="${bx+bwid/2+2}" y1="${y(md)}" y2="${y(md)}" stroke="${g.c}" stroke-width="4"/>`;
+  // cloud
+  const mn=Math.min(...v)-2.2*bw,mx=Math.max(...v)+2.2*bw,xs=[];
+  for(let k=0;k<=80;k++){const t=mn+(mx-mn)*k/80;let d=0;for(const u of v)d+=Math.exp(-(((t-u)/bw)**2)/2);xs.push([t,d])}
+  const dm=Math.max(...xs.map(p=>p[1])),c0=cx+cw*0.07,cW=cw*0.36;
+  const curve=xs.map((p,k)=>`${k?'L':'M'}${(c0+p[1]/dm*cW).toFixed(1)} ${y(p[0]).toFixed(1)}`).join('');
+  o+=`<path d="M${c0} ${y(mn)}L${curve.slice(1)}L${c0} ${y(mx)}Z" fill="${g.c}" fill-opacity=".22" clip-path="url(#rc)"/><path d="${curve}" fill="none" stroke="${g.c}" stroke-width="2" clip-path="url(#rc)"/>`;
+  // labels
+  o+=`<text x="${cx}" y="${H-28}" fill="${g.t}" text-anchor="middle" font-weight="700">${g.k==='Match'?tr('Match','Partido'):tr('Training','Entrenamiento')}</text><text x="${cx}" y="${H-8}" fill="#5b5a6e" text-anchor="middle">${tr('median','mediana')} ${md<0?'−':'+'}${Math.abs(md).toFixed(0)}%</text>`;
+ });
+ rs.innerHTML=`<defs><clipPath id="rc"><rect x="${L}" y="${T}" width="${pw}" height="${ph}"/></clipPath></defs>`+o;
+};
+const rainObs=new ResizeObserver(drawRain);rainObs.observe(rs);
+
+/* load vs strength: two panels redrawn from the analysis (values taken from the original figure files) */
+const REG={"td":{"players":[{"pts":[[3744,6.4],[5422,-8.9],[4133,-4.8]],"line":[[3744,2.82],[5422,-9.97]]},{"pts":[[3236,8.3],[5552,-3.5],[4857,2.5]],"line":[[3236,8.81],[5552,-2.41]]},{"pts":[[3433,14.4],[5257,0.3],[5962,-9.5]],"line":[[3433,14.91],[5962,-8.04]]},{"pts":[[3523,0.4],[4465,-3.1]],"line":[[3523,0.4],[4465,-3.08]]},{"pts":[[3414,11.2],[5274,3.6],[6177,1.8]],"line":[[3414,10.92],[6177,1.24]]},{"pts":[[4032,1.8],[5806,-4.3],[4045,-3.4]],"line":[[4032,-0.75],[5806,-4.27]]},{"pts":[[3146,11.3],[4370,0.9]],"line":[[3146,11.29],[4370,0.94]]},{"pts":[[3263,4.6],[4386,-12.3],[4533,-7.2]],"line":[[3263,4.19],[4533,-10.34]]},{"pts":[[4153,14.2],[6278,-6.1],[7075,-16.2]],"line":[[4153,14.55],[7075,-15.37]]},{"pts":[[3714,5.6],[5539,-5.5],[5637,4.8]],"line":[[3714,5.29],[5637,-0.36]]},{"pts":[[3211,10.9],[6640,-3.4],[4085,3.7]],"line":[[3211,9.26],[6640,-3.92]]},{"pts":[[3843,1.4],[5609,3.3],[6049,-16.5]],"line":[[3843,3.3],[6049,-8.75]]}],"fit":[[3146,7.52],[7075,-10.94]],"rib":[[3146,11.16],[3246,10.54],[3345,9.92],[3444,9.31],[3544,8.7],[3643,8.1],[3743,7.5],[3842,6.92],[3942,6.34],[4041,5.77],[4141,5.21],[4240,4.66],[4340,4.13],[4439,3.61],[4539,3.1],[4638,2.62],[4737,2.15],[4837,1.7],[4936,1.26],[5036,0.84],[5135,0.43],[5235,0.04],[5334,-0.33],[5434,-0.7],[5533,-1.06],[5633,-1.41],[5732,-1.75],[5832,-2.08],[5931,-2.41],[6031,-2.73],[6130,-3.05],[6229,-3.37],[6329,-3.68],[6428,-3.99],[6528,-4.29],[6627,-4.6],[6727,-4.9],[6826,-5.2],[6926,-5.5],[7025,-5.79],[7075,-15.94],[6975,-15.3],[6876,-14.67],[6777,-14.03],[6677,-13.4],[6578,-12.76],[6478,-12.13],[6379,-11.51],[6279,-10.88],[6180,-10.26],[6080,-9.64],[5981,-9.03],[5881,-8.42],[5782,-7.82],[5682,-7.22],[5583,-6.63],[5484,-6.05],[5384,-5.48],[5285,-4.91],[5185,-4.36],[5086,-3.83],[4986,-3.3],[4887,-2.8],[4787,-2.31],[4688,-1.83],[4588,-1.38],[4489,-0.94],[4389,-0.51],[4290,-0.11],[4191,0.29],[4091,0.67],[3992,1.04],[3892,1.4],[3793,1.75],[3693,2.09],[3594,2.43],[3494,2.75],[3395,3.08],[3295,3.4],[3196,3.72],[3146,11.16],[3146,11.16]]},"hisc":{"players":[{"pts":[[10,6.4],[41,-8.8],[34,-4.7]],"line":[[10,6.52],[41,-8.51]]},{"pts":[[6,8.4],[33,-3.4],[16,2.6]],"line":[[6,7.81],[33,-3.78]]},{"pts":[[19,14.4],[21,0.4],[39,-9.4]],"line":[[19,8.66],[39,-10.05]]},{"pts":[[14,0.5],[37,-3.0]],"line":[[14,0.46],[37,-3.01]]},{"pts":[[6,11.2],[23,3.6],[51,1.9]],"line":[[6,9.59],[51,0.85]]},{"pts":[[21,1.9],[49,-4.2],[22,-3.3]],"line":[[21,-0.59],[49,-4.28]]},{"pts":[[9,11.3],[34,1.0]],"line":[[9,11.35],[34,1.0]]},{"pts":[[18,4.7],[36,-12.2],[42,-7.1]],"line":[[18,3.43],[42,-10.8]]},{"pts":[[19,14.3],[25,-6.0],[19,-16.1]],"line":[[19,-0.92],[25,-5.99]]},{"pts":[[20,5.6],[40,-5.4],[35,4.9]],"line":[[20,6.79],[40,-1.96]]},{"pts":[[10,11.0],[36,-3.3],[28,3.8]],"line":[[10,11.48],[36,-2.12]]},{"pts":[[25,1.4],[23,3.4],[41,-16.4]],"line":[[23,3.52],[41,-16.41]]}],"fit":[[6,8.54],[51,-9.59]],"rib":[[6,12.87],[7,12.23],[8,11.6],[9,10.97],[11,10.34],[12,9.72],[13,9.11],[14,8.5],[15,7.89],[16,7.29],[17,6.7],[19,6.13],[20,5.56],[21,5.0],[22,4.47],[23,3.94],[24,3.43],[25,2.95],[27,2.48],[28,2.03],[29,1.6],[30,1.19],[31,0.79],[32,0.41],[33,0.05],[34,-0.3],[36,-0.65],[37,-0.97],[38,-1.29],[39,-1.61],[40,-1.92],[41,-2.22],[42,-2.51],[44,-2.81],[45,-3.09],[46,-3.38],[47,-3.66],[48,-3.94],[49,-4.22],[50,-4.49],[51,-14.54],[50,-13.9],[49,-13.26],[48,-12.62],[46,-11.98],[45,-11.35],[44,-10.72],[43,-10.09],[42,-9.46],[41,-8.85],[40,-8.23],[38,-7.62],[37,-7.02],[36,-6.43],[35,-5.85],[34,-5.28],[33,-4.72],[32,-4.17],[30,-3.64],[29,-3.12],[28,-2.63],[27,-2.15],[26,-1.69],[25,-1.25],[24,-0.83],[23,-0.43],[21,-0.04],[20,0.33],[19,0.69],[18,1.03],[17,1.37],[16,1.69],[15,2.01],[13,2.32],[12,2.62],[11,2.92],[10,3.22],[9,3.51],[8,3.79],[7,4.08],[6,12.87],[6,12.87]]}};
+const PCOL=['#1f3a93','#d0673f','#3f7f8c','#b8893a','#8a4f7d','#5b8a3c','#c24d6e','#2e6fb5','#8c5a2b','#4a9a86','#a35d9e','#6a7f2a'];
+const PANELS=[
+ {el:$('regA'),d:REG.td,t:'Total distance (m)',tes:'Distancia total (m)',st:'R² = 0.61 · p < 0.001',x0:3000,x1:7200,ticks:[3000,4000,5000,6000,7000],fmt:v=>v.toLocaleString(LANG==='es'?'es':'en')},
+ {el:$('regB'),d:REG.hisc,t:'High-intensity speed changes (#)',tes:'Cambios de velocidad de alta intensidad (n.º)',st:'R² = 0.38 · p < 0.001',x0:0,x1:55,ticks:[0,10,20,30,40,50],fmt:v=>String(v)}
+];
+const drawReg=P=>{
+ const sv=P.el,W=sv.clientWidth,H=sv.clientHeight;if(!W||!H)return;
+ const nar=W<380,L=nar?44:56,R=10,T=56,B=32,pw=W-L-R,ph=H-T-B;
+ const lo=-20,hi=15,x=v=>L+(v-P.x0)/(P.x1-P.x0)*pw,y=v=>T+(hi-v)/(hi-lo)*ph;
+ let o=`<defs><clipPath id="c${P.el.id}"><rect x="${L}" y="${T}" width="${pw}" height="${ph}"/></clipPath></defs>`;
+ o+=`<text x="0" y="18" fill="#0b1d4d" font-weight="700" style="font:700 ${W<480?15:17}px Archivo,sans-serif">${LANG==='es'?P.tes:P.t}</text><text x="0" y="40" fill="#5b5a6e">${P.st}</text>`;
+ for(let v=-20;v<=10;v+=10)o+=`<line x1="${L}" x2="${L+pw}" y1="${y(v)}" y2="${y(v)}" stroke="#d9c9ad"/><text x="${L-8}" y="${y(v)+5}" fill="#5b5a6e" text-anchor="end">${v>0?'+':v<0?'−':''}${Math.abs(v)}%</text>`;
+ o+=`<line x1="${L}" x2="${L+pw}" y1="${y(0)}" y2="${y(0)}" stroke="#0b1d4d" stroke-width="1.2" stroke-dasharray="4 4"/>`;
+ const tk=nar?P.ticks.filter((_,i)=>i%2===0):P.ticks;
+ tk.forEach(v=>{o+=`<text x="${x(v)}" y="${H-8}" fill="#5b5a6e" text-anchor="middle">${P.fmt(v)}</text>`});
+ o+=`<line x1="${L}" x2="${L+pw}" y1="${T+ph}" y2="${T+ph}" stroke="#8d7f67" stroke-width="1.2"/>`;
+ o+=`<g clip-path="url(#c${P.el.id})">`;
+ o+=`<path d="${P.d.rib.map((p,i)=>(i?'L':'M')+x(p[0]).toFixed(1)+' '+y(p[1]).toFixed(1)).join('')}Z" fill="#e1cfb0" fill-opacity=".85"/>`;
+ P.d.players.forEach((pl,i)=>{const c=PCOL[i%PCOL.length];if(pl.line)o+=`<line x1="${x(pl.line[0][0])}" y1="${y(pl.line[0][1])}" x2="${x(pl.line[1][0])}" y2="${y(pl.line[1][1])}" stroke="${c}" stroke-width="1.6" stroke-opacity=".75"/>`});
+ o+=`<line x1="${x(P.d.fit[0][0])}" y1="${y(P.d.fit[0][1])}" x2="${x(P.d.fit[1][0])}" y2="${y(P.d.fit[1][1])}" stroke="#0b1d4d" stroke-width="3.5" stroke-linecap="round"/>`;
+ P.d.players.forEach((pl,i)=>{const c=PCOL[i%PCOL.length];pl.pts.forEach(p=>{o+=`<circle cx="${x(p[0]).toFixed(1)}" cy="${y(p[1]).toFixed(1)}" r="${nar?4:5}" fill="${c}" stroke="#efe3d0" stroke-width="1.2"/>`})});
+ o+=`</g>`;
+ sv.innerHTML=o;
+};
+const regObs=new ResizeObserver(()=>PANELS.forEach(drawReg));PANELS.forEach(P=>regObs.observe(P.el));
+
+/* figure carousel */
+const sl=$('slides'),tabs=[...document.querySelectorAll('#tabs button')];
+let cur=0;
+const go=i=>{cur=(i+tabs.length)%tabs.length;mark(cur)};
+
+const mark=i=>{tabs.forEach((b,j)=>{b.setAttribute('aria-selected',j===i);b.tabIndex=j===i?0:-1});[...sl.children].forEach((c,j)=>c.classList.toggle('on',j===i))};
+
+tabs.forEach(b=>b.addEventListener('click',()=>go(+b.dataset.i)));
+$('tabs').addEventListener('keydown',e=>{if(e.key==='ArrowRight'){go(cur+1);tabs[cur].focus()}if(e.key==='ArrowLeft'){go(cur-1);tabs[cur].focus()}});
+mark(0);
+let sx=null,sy=0;sl.addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});sl.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;sx=null;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy))go(cur+(dx<0?1:-1))});
+
+/* language switch */
+const statics=[...document.querySelectorAll('[data-es]')];
+statics.forEach(el=>{el.dataset.en=el.innerHTML});
+const setLang=l=>{
+ LANG=l;document.documentElement.lang=l;
+ statics.forEach(el=>{el.innerHTML=l==='es'?el.dataset.es:el.dataset.en});
+ document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));
+ renderAll();
+ try{draw();drawRain();PANELS.forEach(drawReg)}catch(e){}
+ try{localStorage.setItem('lang',l)}catch(e){}
+};
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+let saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
+if(saved==='es')setLang('es');
+
+/* copy email */
+const cb=$('copyMail');
+cb.addEventListener('click',async()=>{
+ const addr='mjhsportsscience@gmail.com',lab=()=>cb.textContent=tr('Copy email','Copiar email');
+ try{await navigator.clipboard.writeText(addr);cb.textContent=tr('Copied ✓','Copiado ✓')}
+ catch(e){const r=document.createRange();r.selectNodeContents($('mail'));const sel=getSelection();sel.removeAllRanges();sel.addRange(r);cb.textContent=tr('Selected: press Ctrl/Cmd+C','Seleccionado: pulsa Ctrl/Cmd+C')}
+ setTimeout(lab,2500);
+});
+}
+</script>
+</body>
+</html>
